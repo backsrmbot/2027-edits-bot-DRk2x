@@ -92,9 +92,9 @@ async def start(client, message):
     if len(message.command) != 2:
         buttons = [[
                     InlineKeyboardButton('ᴀʙᴏᴜᴛ 📜', callback_data='about'),
-                    InlineKeyboardButton('ᴜᴘɢʀᴀᴅᴇ 🎟', callback_data="premium_info")
+                    InlineKeyboardButton('ᴜᴘᴅᴀᴛᴇs ♲︎︎︎', url="https://t.me/Rk2xBotz")
                 ],[
-                    InlineKeyboardButton('🌸 ᴀɴɪᴍᴇ ɢᴜɪᴅᴇ 🌸', user_id=int(OWNER))
+                    InlineKeyboardButton('🌸 ᴍᴏᴠɪᴇs ɢᴜɪᴅᴇ 🌸', user_id=int(OWNER))
                 ]]
         reply_markup = InlineKeyboardMarkup(buttons)
         m=await message.reply_sticker("CAACAgUAAxkBAAI47WjK1V24t_kyUL-ywJQQdxtaWnaeAAIMFgACpzEZVdpZS0jMvfn5HgQ")
