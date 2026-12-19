@@ -1,9 +1,15 @@
 class script(object):
-    START_TXT = """<b>{}, {}
+    START_TXT = """<b><u>⚡Free All Movies Series Pro💫</u></b>
 
-ɪ ᴀᴍ <a href="https://telegram.me/{}">{}</a>, ᴀ ᴘᴏᴡᴇʀꜰᴜʟ ᴀɴɪᴍᴇ ᴀᴜᴛᴏ-ꜰɪʟᴛᴇʀ ʙᴏᴛ ᴡɪᴛʜ ᴘʀᴇᴍɪᴜᴍ ꜰᴇᴀᴛᴜʀᴇꜱ ❤‍🔥
+<b>ʜᴇʏ {}, {}</b>
 
-<blockquote><i>✨ ꜱᴇᴀʀᴄʜ ᴀɴʏ ᴀɴɪᴍᴇ ᴄᴏɴᴛᴇɴᴛ ɪɴ ꜱᴇᴄᴏɴᴅꜱ.</i></blockquote></b>"""
+<b>ᴍᴏᴠɪᴇs sᴇʀɪᴇs ʀᴇǫᴜᴇsᴛ ᴜsᴇ
+/request Mᴏᴠɪᴇs Nᴀᴍᴇ</b>
+
+<b>🤖 ɪ ᴀᴍ <a href=https://t.me/{}>{}</a>, ᴛʜᴇ ᴍᴏꜱᴛ ᴘᴏᴡᴇʀꜰᴜʟ ᴀᴜᴛᴏ ꜰɪʟᴛᴇʀ ʙᴏᴛ ᴡɪᴛʜ ᴍᴏᴠɪᴇs sᴇʀɪᴇs ᴘʀᴏᴠɪᴅᴇʀ.</b>
+<b>🎬 Search Movies & WebSeries Easily  
+Use Correct <u><a href="https://www.google.com">Google Spelling</a></u> And Send Name Here 🚀</b>
+"""
 
     ABOUT_TXT = """<b>‣ ᴍʏ ɴᴀᴍᴇ : <a href=https://telegram.me/{}>{}</a>
 ‣ ᴄʀᴇᴀᴛᴏʀ : <a href='https://telegram.me/ComicArc'>ʀᴀʜᴜʟ</a> 
@@ -122,13 +128,14 @@ class script(object):
 ‣ ɪᴅ : <code>{}</code>
 ‣ ɴᴀᴍᴇ : {}
 
-‣ ᴍᴇssᴀɢᴇ : {}</b>"""
+‣ ᴍᴇssᴀɢᴇ</b> : <code>{}</code>"""
 
-    CAPTION = """<b>‣ ɴᴀᴍᴇ : </b><i>{file_name}</i>
-
-<b>‣ ꜱɪᴢᴇ : </b>{file_size}
-
-<b>🍁 ʙʏ : <a href="https://telegram.me/techifybots">[ ᴛᴇᴄʜɪꜰʏʙᴏᴛs ]</a></b>"""
+    CAPTION = """<b>‣ 𝗙𝗶𝗹𝗲 𝗡𝗮𝗺𝗲:<b> @Rk2xBotz.</b> <code>{file_name}</code>
+➠ 𝗛𝗮𝘃𝗶𝗻𝗴 𝗶𝘀𝘀𝘂𝗲:<b><a href="https://t.me/NotRk2xBot">[Owner Bot™]</a></b>
+➠ 𝗡𝗲𝘄 𝗵𝗲𝗿𝗲:<b><a href="https://t.me/+q4_4N_gRvfo4OGM1">[Update Channel™]</a></b>
+━━━━━━━━━━━━━━‌‌
+🪫 𝗣𝗼𝘄𝗲𝗿𝗲𝗱 𝗯𝘆: 
+- <b><a href="https://t.me/rk2xbotz">[Rk2xBotz™]</a></b> | <b><a href="https://t.me/rkcinehub">[RkCineHub™]</a></b> -"""
 
     IMDB_TEMPLATE_TXT = """<b><a href={url}>{title} (<a href={url}/releaseinfo>{year}</a>)
 
