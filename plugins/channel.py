@@ -486,10 +486,10 @@ def generate_movie_message(movie_doc, base_name):
                 'filename': file["filename"],
                 'file_id': file.get('file_id', 'unknown_id'),
                 'file_size': file.get('file_size', 0),
-                'language': file.get("language", "N/A"),
+                'language': file.get("language", "Multi Audio"),
                 'ott_platform': file.get("ott_platform", "N/A")
             })
-        if file.get("language") and file["language"] != "N/A":
+        if file.get("language") and file["language"] != "Multi Audio":
             all_languages.update(l.strip() for l in file["language"].split(",") if l.strip())
         if file.get("tag"):
             all_tags.add(file["tag"])
@@ -574,7 +574,7 @@ def generate_movie_message(movie_doc, base_name):
             all_ep_parts = collapsed + sorted(ranges, key=lambda s: int(s.split("-")[0]))
             caption_lines.append(f"Season {int(season)}: Episodes {', '.join(all_ep_parts)}")
         caption_lines.append("")
-    caption_lines.append("<blockquote>〽️ Powered by @ComicArc</blockquote>")
+    caption_lines.append("<blockquote>〽️ Powered by @Rk2xBotz</blockquote>")
     text = "\n".join(caption_lines).rstrip("\n")
     buttons = [[InlineKeyboardButton("🔍 ꜱᴇᴀʀᴄʜ ʜᴇʀᴇ", url=GROUP_LINK)]]
     return text, InlineKeyboardMarkup(buttons)
