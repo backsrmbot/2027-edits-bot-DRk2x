@@ -168,7 +168,7 @@ async def extract_data_handler(client: Client, query: CallbackQuery):
             page_parts.append("<b>𝖲𝗎𝖻𝗍𝗂𝗍𝗅𝖾 𝖳𝗋𝖺𝖼𝗄𝗌:</b> None<br>")
 
         page_parts.append(
-            '<i><b>ᴊᴏɪɴ <a href="https://telegram.me/TechifyBots">ᴛᴇᴄʜɪꜰʏ ʙᴏᴛs</a></b></i>'
+            '<i><b>ᴊᴏɪɴ <a href="https://telegram.me/rk2xbotz">ʀᴋ2x ʙᴏᴛᴢ</a></b></i>'
         )
 
         page_content = "".join(page_parts)
